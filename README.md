@@ -9,7 +9,6 @@ This repo documents my Day 5 hands-on AWS labs focused on Amazon S3 and CloudFro
 - S3 Versioning hands-on
 - S3 Default Encryption (SSE-S3) hands-on
 - CloudFront distribution with S3 origin using Origin Access Control (OAC)
-- Troubleshooting: `404 NoSuchKey` (missing `index.html` / `error.html`) resolution
 
 ---
 
@@ -31,7 +30,6 @@ A simple static website hosted in S3 and delivered globally using CloudFront.
 3. Enabled **Default Encryption (SSE-S3)** and verified encryption on objects
 4. Created **CloudFront distribution** with S3 origin and enabled **OAC**
 5. Set CloudFront **Default root object** = `index.html`
-6. Troubleshot and fixed `404 NoSuchKey` by ensuring objects exist at the correct key path and invalidating cache
 
 ---
 
@@ -39,7 +37,6 @@ A simple static website hosted in S3 and delivered globally using CloudFront.
 - `/website` → Static site files (`index.html`, `error.html`)
 - `/notes` → Step-by-step lab notes + troubleshooting notes
 - `/notes/policies` → Sample policies (public website and CloudFront OAC approach)
-- `/screenshots` → Optional evidence screenshots
 
 ---
 
